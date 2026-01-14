@@ -1,34 +1,51 @@
 package euromoon;
+
+import java.time.LocalDateTime;
+
 /**
  * Represents a journey from one station to another.
  * A journey uses a specific carriage.
- * @author Kulmoon
+ * @author Kulsoom
  */
+
+
 public class Journey {
 
     private String departureStation;
     private String destinationStation;
-    private Carriage carriage;
+    private LocalDateTime departureTime;
+    private Train train;
 
-    // Constructor
-    public Journey(String departureStation, String destinationStation, Carriage carriage) {
+    public Journey(String departureStation,
+                   String destinationStation,
+                   LocalDateTime departureTime,
+                   Train train) {
         this.departureStation = departureStation;
         this.destinationStation = destinationStation;
-        this.carriage = carriage;
+        this.departureTime = departureTime;
+        this.train = train;
+    }
+    public void setTrain(Train train) {
+        this.train = train;
     }
 
-    // Get departure station
+    public Train getTrain() {
+        return train;
+    }
+
+    public Journey(String brussels, String destination, Carriage carriage) {
+    }
+
     public String getDepartureStation() {
         return departureStation;
     }
 
-    // Get destination station
     public String getDestinationStation() {
         return destinationStation;
     }
-
-    // Get carriage used for the journey
-    public Carriage getCarriage() {
-        return carriage;
+    public LocalDateTime getDepartureTime() {
+        return departureTime;
     }
-}
+
+
+    }

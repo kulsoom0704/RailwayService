@@ -1,5 +1,5 @@
 package euromoon;
-/*
+/**
  * A Carriage (wagon) that belongs to a train.
  * Each carriage has:
  * - a unique id

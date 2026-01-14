@@ -1,6 +1,6 @@
 package euromoon;
-/*
- * Represents the type of a locomotive.
+/**
+ * Represents the type of locomotive.
  */
 public enum LocomotiveType {
     PASSENGER,

@@ -1,5 +1,6 @@
 package euromoon;
-/*
+
+/**
  * Represents a ticket for a passenger on a specific journey.
  */
 public class Ticket {

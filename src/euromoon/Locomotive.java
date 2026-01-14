@@ -1,5 +1,6 @@
 package euromoon;
-/*
+
+/**
  * Represents a locomotive (engine) of a train.
  * A locomotive has an id and a type.
  */

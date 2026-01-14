@@ -1,5 +1,6 @@
 package euromoon;
-/*
+
+/**
  * Represents the class of a train carriage.
  */
 public enum TrainClass {

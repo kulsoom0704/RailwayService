@@ -2,19 +2,28 @@ package euromoon;
 
 import java.util.ArrayList;
 import java.util.List;
-
+/**
+ * Calculates and returns the total number of seats in the train by
+ * Looping through all carriages
+ * Adding up the number of seats in each carriage
+ * Return value
+ * Total number of available seats (int)
+ * @return
+ */
 public class Train {
 
     private Locomotive locomotive;
     private List<Carriage> carriages;
 
-    // Constructor
     public Train(Locomotive locomotive) {
         this.locomotive = locomotive;
         this.carriages = new ArrayList<>();
     }
 
-    // Add a carriage
+    /**
+     * Adds a carriage to the train if it is not null.
+     */
+
     public void addCarriage(Carriage carriage) {
         if (carriage != null) {
             carriages.add(carriage);
@@ -31,7 +40,6 @@ public class Train {
         return carriages;
     }
 
-    // Get total number of seats
     public int getTotalNumberOfSeats() {
         int total = 0;
         for (Carriage carriage : carriages) {
