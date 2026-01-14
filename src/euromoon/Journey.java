@@ -1,7 +1,8 @@
 package euromoon;
-/*
+/**
  * Represents a journey from one station to another.
  * A journey uses a specific carriage.
+ * @author Kulmoon
  */
 public class Journey {
 
